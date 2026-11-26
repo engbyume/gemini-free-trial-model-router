@@ -1,5 +1,5 @@
 ---
-name: gemini-budget-model-router
+name: gemini-free-trial-model-router
 description: >-
   Mandatory for every Gemini and Antigravity task. Routes parent and subagent
   work by task difficulty: routine easy/medium tasks to Hydrogen Low, routine
